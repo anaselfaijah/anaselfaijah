@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="512" viewBox="0 0 490 512" role="img">
+<title>Languages and GitHub stats for anaselfaijah</title>
+<desc>Code by bytes in original public repositories. Python 93.43%, Shell 4.25%, PowerShell 2.32%. 12 repositories, 11 stars, 6 public pull requests, 2 merged.</desc>
+<defs><linearGradient id="sky" x2="95%" y2="100%"><stop stop-color="#211c44"/><stop offset="1" stop-color="#13132e"/></linearGradient></defs>
+<g transform="translate(0 0)">
+  <rect x="1" y="1" width="488" height="244" rx="18" fill="url(#sky)" stroke="#3b345c" stroke-width="2"/>
+  <path d="M29 28l9 8-9 8m13 0h11" stroke="#6cebd2" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+  <text x="67" y="43" fill="#fff0d3" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="24" font-weight="700" text-anchor="start">languages</text>
+  <path fill="#6cebd2" d="M447 24h3v7h6v3h-6v7h-3v-7h-6v-3h6z"/>
+  <path fill="#9780d3" d="M462 39h2v4h4v2h-4v4h-2v-4h-4v-2h4zM429 39h3v3h-3z"/>
+  <path stroke="#40375e" d="M27 64h436"/>
+<circle cx="105" cy="154" r="63" stroke="#6cebd2" stroke-width="15" fill="none" stroke-dasharray="366.8499 28.9908" transform="rotate(-90.0000 105 154)"/>
+<rect x="204" y="104" width="12" height="12" rx="3" fill="#6cebd2"/>
+<text x="228" y="117" fill="#eae8ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="start">Python</text>
+<text x="460" y="117" fill="#6cebd2" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="21" font-weight="700" text-anchor="end">93.43%</text>
+<circle cx="105" cy="154" r="63" stroke="#ffba83" stroke-width="15" fill="none" stroke-dasharray="13.8171 382.0236" transform="rotate(246.3625 105 154)"/>
+<rect x="204" y="148" width="12" height="12" rx="3" fill="#ffba83"/>
+<text x="228" y="161" fill="#eae8ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="start">Shell</text>
+<text x="460" y="161" fill="#ffba83" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="21" font-weight="700" text-anchor="end">4.25%</text>
+<circle cx="105" cy="154" r="63" stroke="#b89bff" stroke-width="15" fill="none" stroke-dasharray="6.1737 389.6670" transform="rotate(261.6569 105 154)"/>
+<rect x="204" y="192" width="12" height="12" rx="3" fill="#b89bff"/>
+<text x="228" y="205" fill="#eae8ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="500" text-anchor="start">PowerShell</text>
+<text x="460" y="205" fill="#b89bff" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="21" font-weight="700" text-anchor="end">2.32%</text>
+<g transform="translate(71 126) scale(4)" shape-rendering="crispEdges"><path fill="#120f2c" d="M1 0h1v1h-1ZM15 0h1v1h-1ZM1 1h1v1h-1ZM2 1h1v1h-1ZM14 1h1v1h-1ZM15 1h1v1h-1ZM1 2h1v1h-1ZM3 2h1v1h-1ZM13 2h1v1h-1ZM15 2h1v1h-1ZM1 3h1v1h-1ZM4 3h1v1h-1ZM5 3h1v1h-1ZM11 3h1v1h-1ZM12 3h1v1h-1ZM15 3h1v1h-1ZM1 4h1v1h-1ZM15 4h1v1h-1ZM1 5h1v1h-1ZM15 5h1v1h-1ZM0 6h1v1h-1ZM16 6h1v1h-1ZM0 7h1v1h-1ZM4 7h1v1h-1ZM5 7h1v1h-1ZM11 7h1v1h-1ZM12 7h1v1h-1ZM16 7h1v1h-1ZM0 8h1v1h-1ZM4 8h1v1h-1ZM5 8h1v1h-1ZM11 8h1v1h-1ZM12 8h1v1h-1ZM16 8h1v1h-1ZM0 9h1v1h-1ZM16 9h1v1h-1ZM0 10h1v1h-1ZM16 10h1v1h-1ZM1 11h1v1h-1ZM15 11h1v1h-1ZM2 12h1v1h-1ZM3 12h1v1h-1ZM13 12h1v1h-1ZM14 12h1v1h-1ZM4 13h1v1h-1ZM5 13h1v1h-1ZM6 13h1v1h-1ZM7 13h1v1h-1ZM8 13h1v1h-1ZM9 13h1v1h-1ZM10 13h1v1h-1ZM11 13h1v1h-1ZM12 13h1v1h-1Z"/><path fill="#ffb562" d="M2 2h1v1h-1ZM14 2h1v1h-1ZM3 3h1v1h-1ZM6 3h1v1h-1ZM7 3h1v1h-1ZM8 3h1v1h-1ZM9 3h1v1h-1ZM10 3h1v1h-1ZM13 3h1v1h-1ZM4 4h1v1h-1ZM5 4h1v1h-1ZM7 4h1v1h-1ZM9 4h1v1h-1ZM11 4h1v1h-1ZM12 4h1v1h-1ZM2 5h1v1h-1ZM3 5h1v1h-1ZM4 5h1v1h-1ZM5 5h1v1h-1ZM7 5h1v1h-1ZM9 5h1v1h-1ZM11 5h1v1h-1ZM12 5h1v1h-1ZM13 5h1v1h-1ZM14 5h1v1h-1ZM1 6h1v1h-1ZM2 6h1v1h-1ZM3 6h1v1h-1ZM4 6h1v1h-1ZM5 6h1v1h-1ZM6 6h1v1h-1ZM8 6h1v1h-1ZM9 6h1v1h-1ZM10 6h1v1h-1ZM11 6h1v1h-1ZM12 6h1v1h-1ZM13 6h1v1h-1ZM14 6h1v1h-1ZM15 6h1v1h-1ZM2 7h1v1h-1ZM3 7h1v1h-1ZM6 7h1v1h-1ZM7 7h1v1h-1ZM8 7h1v1h-1ZM9 7h1v1h-1ZM10 7h1v1h-1ZM13 7h1v1h-1ZM14 7h1v1h-1ZM1 8h1v1h-1ZM2 8h1v1h-1ZM3 8h1v1h-1ZM6 8h1v1h-1ZM7 8h1v1h-1ZM8 8h1v1h-1ZM9 8h1v1h-1ZM10 8h1v1h-1ZM13 8h1v1h-1ZM14 8h1v1h-1ZM15 8h1v1h-1ZM1 9h1v1h-1ZM4 9h1v1h-1ZM6 9h1v1h-1ZM10 9h1v1h-1ZM12 9h1v1h-1ZM15 9h1v1h-1ZM1 10h1v1h-1ZM15 10h1v1h-1Z"/><path fill="#fff0bd" d="M5 9h1v1h-1ZM7 9h1v1h-1ZM8 9h1v1h-1ZM9 9h1v1h-1ZM11 9h1v1h-1ZM2 10h1v1h-1ZM3 10h1v1h-1ZM4 10h1v1h-1ZM5 10h1v1h-1ZM6 10h1v1h-1ZM10 10h1v1h-1ZM11 10h1v1h-1ZM12 10h1v1h-1ZM13 10h1v1h-1ZM14 10h1v1h-1ZM2 11h1v1h-1ZM3 11h1v1h-1ZM4 11h1v1h-1ZM7 11h1v1h-1ZM10 11h1v1h-1ZM11 11h1v1h-1ZM12 11h1v1h-1ZM13 11h1v1h-1ZM14 11h1v1h-1ZM4 12h1v1h-1ZM5 12h1v1h-1ZM6 12h1v1h-1ZM7 12h1v1h-1ZM8 12h1v1h-1ZM9 12h1v1h-1ZM10 12h1v1h-1ZM11 12h1v1h-1ZM12 12h1v1h-1Z"/><path fill="#d46545" d="M6 4h1v1h-1ZM8 4h1v1h-1ZM10 4h1v1h-1ZM6 5h1v1h-1ZM8 5h1v1h-1ZM10 5h1v1h-1ZM7 6h1v1h-1ZM1 7h1v1h-1ZM15 7h1v1h-1Z"/><path fill="#fb898a" d="M2 3h1v1h-1ZM14 3h1v1h-1ZM2 4h1v1h-1ZM3 4h1v1h-1ZM13 4h1v1h-1ZM14 4h1v1h-1ZM2 9h1v1h-1ZM3 9h1v1h-1ZM13 9h1v1h-1ZM14 9h1v1h-1ZM7 10h1v1h-1ZM9 10h1v1h-1Z"/><path fill="#993d49" d="M8 10h1v1h-1ZM5 11h1v1h-1ZM6 11h1v1h-1ZM8 11h1v1h-1ZM9 11h1v1h-1Z"/></g>
+</g>
+<g transform="translate(0 266)">
+  <rect x="1" y="1" width="488" height="244" rx="18" fill="url(#sky)" stroke="#3b345c" stroke-width="2"/>
+  <path d="M29 28l9 8-9 8m13 0h11" stroke="#ffba83" stroke-width="3.5" stroke-linejoin="round" fill="none"/>
+  <text x="67" y="43" fill="#fff0d3" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="24" font-weight="700" text-anchor="start">github stats</text>
+  <path fill="#ffba83" d="M447 24h3v7h6v3h-6v7h-3v-7h-6v-3h6z"/>
+  <path fill="#9780d3" d="M462 39h2v4h4v2h-4v4h-2v-4h-4v-2h4zM429 39h3v3h-3z"/>
+  <path stroke="#40375e" d="M27 64h436"/>
+<g transform="translate(0 0)">
+<path d="M239 86v136M28 153h434" stroke="#3c355a"/>
+<path transform="translate(33 96) scale(1.42)" stroke="#6cebd2" d="M5 19V5a2 2 0 0 1 2-2h12v14H7a2 2 0 0 0 0 4h12v-4M9 7h6" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="85" y="115" fill="#fff0d3" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="31" font-weight="700" text-anchor="start">12</text>
+<text x="85" y="137" fill="#cbc4e5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" text-anchor="start">repositories</text>
+<path transform="translate(264 96) scale(1.42)" stroke="#ffba83" d="M12 2l3 6.4 7 1-5.1 5 1.2 7-6.1-3.3-6.1 3.3 1.2-7-5.1-5 7-1z" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="316" y="115" fill="#fff0d3" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="31" font-weight="700" text-anchor="start">11</text>
+<text x="316" y="137" fill="#cbc4e5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" text-anchor="start">stars</text>
+<path transform="translate(33 171) scale(1.42)" stroke="#ff8db4" d="M5 9v6M12 6h4q3 0 3 3v6M15 3l-3 3 3 3M5 3a3 3 0 1 0 .01 0M5 15a3 3 0 1 0 .01 0M19 15a3 3 0 1 0 .01 0" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="85" y="190" fill="#fff0d3" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="31" font-weight="700" text-anchor="start">6</text>
+<text x="85" y="212" fill="#cbc4e5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" text-anchor="start">pull requests</text>
+<path transform="translate(264 171) scale(1.42)" stroke="#b89bff" d="M6 8v8M6 8q1 10 10 10M6 2a3 3 0 1 0 .01 0M6 16a3 3 0 1 0 .01 0M19 15a3 3 0 1 0 .01 0" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="316" y="190" fill="#fff0d3" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="31" font-weight="700" text-anchor="start">2</text>
+<text x="316" y="212" fill="#cbc4e5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" text-anchor="start">merged</text>
+</g>
+</g>
+</svg>

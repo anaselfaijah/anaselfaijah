@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="146" height="38" viewBox="0 0 146 38" role="img">
+<title>python/mypy #22747 (open)</title>
+<rect x=".5" y=".5" width="145" height="37" fill="#211c44" stroke="#49406a" rx="8"/>
+<path transform="translate(7 10) scale(.75)" d="M5 9v6M12 6h4q3 0 3 3v6M15 3l-3 3 3 3M5 3a3 3 0 1 0 .01 0M5 15a3 3 0 1 0 .01 0M19 15a3 3 0 1 0 .01 0" fill="none" stroke="#79ebd3" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="31" y="24" fill="#fff0d3" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="12" font-weight="600" text-anchor="start">mypy</text>
+<text x="138" y="24" fill="#79ebd3" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="13" font-weight="600" text-anchor="end">#22747</text>
+</svg>
