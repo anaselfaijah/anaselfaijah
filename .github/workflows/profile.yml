@@ -2,18 +2,21 @@ name: Refresh profile
 
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
   push:
     paths:
       - '.github/workflows/profile.yml'
       - '.github/update_profile.py'
+      - '.github/logos/**'
       - 'README.md'
 
 permissions:
   contents: write
 
-concurrency: refresh-profile
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: ${{ github.event_name != 'schedule' }}
 
 jobs:
   update:

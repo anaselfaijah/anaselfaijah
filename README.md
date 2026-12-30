@@ -23,9 +23,10 @@ In my spare time I do research and write code. You can check out [all my PRs](ht
 
 <!-- recent-prs:start -->
 <p align="center">
-  <a href="https://github.com/actualbudget/actual/pull/10251" title="actualbudget/actual #10251 (open)"><img src="./assets/pr-1.svg" alt="actualbudget/actual #10251 (open)"></a>
+  <a href="https://github.com/actualbudget/actual/pull/10251" title="actualbudget/actual #10251 (merged)"><img src="./assets/pr-1.svg" alt="actualbudget/actual #10251 (merged)"></a>
   <a href="https://github.com/passbolt/passbolt_browser_extension/pull/312" title="passbolt/passbolt_browser_extension #312 (open)"><img src="./assets/pr-2.svg" alt="passbolt/passbolt_browser_extension #312 (open)"></a>
   <a href="https://github.com/RobinHerbots/Inputmask/pull/2935" title="RobinHerbots/Inputmask #2935 (merged)"><img src="./assets/pr-3.svg" alt="RobinHerbots/Inputmask #2935 (merged)"></a>
   <a href="https://github.com/python/mypy/pull/22747" title="python/mypy #22747 (open)"><img src="./assets/pr-4.svg" alt="python/mypy #22747 (open)"></a>
+  <a href="https://github.com/BCUninstaller/Bulk-Crap-Uninstaller/pull/1092" title="BCUninstaller/Bulk-Crap-Uninstaller #1092 (open)"><img src="./assets/pr-5.svg" alt="BCUninstaller/Bulk-Crap-Uninstaller #1092 (open)"></a>
 </p>
 <!-- recent-prs:end -->

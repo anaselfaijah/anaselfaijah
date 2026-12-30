@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="146" height="38" viewBox="0 0 146 38" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="148" height="50" viewBox="0 0 148 50" role="img">
 <title>RobinHerbots/Inputmask #2935 (merged)</title>
-<rect x=".5" y=".5" width="145" height="37" fill="#211c44" stroke="#49406a" rx="8"/>
-<path transform="translate(7 10) scale(.75)" d="M6 8v8M6 8q1 10 10 10M6 2a3 3 0 1 0 .01 0M6 16a3 3 0 1 0 .01 0M19 15a3 3 0 1 0 .01 0" fill="none" stroke="#c7a6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="31" y="24" fill="#fff0d3" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="12" font-weight="600" text-anchor="start">Inputmask</text>
-<text x="138" y="24" fill="#c7a6ff" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="13" font-weight="600" text-anchor="end">#2935</text>
+<rect x=".5" y=".5" width="147" height="49" fill="#1b193a" stroke="#c7a6ff" stroke-opacity=".6" rx="10"/>
+<rect x="7" y="8" width="34" height="34" rx="8" fill="#f7f6ff"/>
+<image x="11" y="12" width="26" height="26" xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAACe0lEQVR42u2aMWiUMRiGH68ndbBbBxFUkNJBENwEqY5qRdAuipOQySUgIgREJxEJCg4ZdDGrOAgnCL3BSaoWdBMcpIsK6uBkRSxozwvNnT/Xnt4fWi7X+144OPqTfH2fP/mSyxcQiUQikUg0rNqS0sg6vx04CGwt0ewbMG+0Ws4JQDXB/DjwGtiTEK8GzOQEoJLQZjrRfNBp6/yOQQfwBvidGO8j8HUz5ICjwKk1AF4ofL/X8ewHcNdotTDwALpAuQNcLPxpxmhVy30VqDDkGnoA1Y5hPNpc4k4C+4CRLm0awHOj1dOSUyTEOg/s6pPXkLjfAk+MVkurAFjnDwEPgN09dNawzp8wWtXLMGhuhi5l8NI/WOfPGa1etKeAdX4SqPdovpU8p0oGPpLJqA8e69FzOwdcB8ZKdBKG0OOSgR9mNPXHouf2FJguPAx79avA53/MpZdl13Oj1W3r/Dww0SfTO6PpStFz1Tq/rePtLxitbm7Ef2C0mgPm+vXarfMhCU+2RkHwvtYymNWvtXXWsuwDBIAAEAACQAAIAAEgAASAABAAAkAACAABIAAEgAAYKiirvFWNVj+t84uFk+EJ6/wV4FOXTpKOxVk5lZ3q87F4MfZi8N6qC8wCZwqUbvynsyXr/GGj1asS5i8DtzIaDbPFIXEtECnReDRekCijsxmZ/x49rwAwWr0DjofCYY8dNBIKHM8yMR88Houe/1aHQ7U0Fgw3pDweQsTydJ7l8QghPHgUP+sqo9Wvpvn7sg8QAHlJrsklmD8Qr8qOJMQLFyX3xnwwsFNgf6J54gowPug5IOyg3ifGqxmtvmyGHLBprsuLRCKRSCQaXv0BCtWunmIP3zQAAAAASUVORK5CYII="/>
+<text x="48" y="21" fill="#fff0d3" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="650" text-anchor="start">Inputmask</text>
+<text x="48" y="38" fill="#c7a6ff" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" text-anchor="start">#2935 · merged</text>
 </svg>

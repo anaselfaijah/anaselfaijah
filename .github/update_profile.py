@@ -1,4 +1,5 @@
 """Refresh the profile from public GitHub data, leaving the intro alone."""
+import base64
 import json
 import math
 import os
@@ -11,6 +12,14 @@ from urllib.request import Request, urlopen
 
 USER = "anaselfaijah"
 ROOT = Path(__file__).resolve().parents[1]
+PR_LIMIT = 5
+PROJECTS = {
+    "actualbudget/actual": ("Actual Budget", "actual.png"),
+    "passbolt/passbolt_browser_extension": ("Passbolt", "passbolt.png"),
+    "robinherbots/inputmask": ("Inputmask", "inputmask.png"),
+    "python/mypy": ("mypy", "mypy.png"),
+    "bcuninstaller/bulk-crap-uninstaller": ("BCUninstaller", "bcu.png"),
+}
 START = "<!-- recent-prs:start -->"
 END = "<!-- recent-prs:end -->"
 PALETTE = ("#6cebd2", "#ffba83", "#b89bff", "#ff8db4", "#8cc9ff", "#ffd571", "#91e899")
@@ -48,11 +57,11 @@ def fetch():
         page += 1
 
     query = f"author:{USER} is:pr is:public"
-    prs = github("search/issues", q=query, sort="created", order="desc", per_page=4)
+    prs = github("search/issues", q=query, sort="created", order="desc", per_page=PR_LIMIT)
     merged = github("search/issues", q=query + " is:merged", per_page=1)
     if prs["incomplete_results"] or merged["incomplete_results"]:
         raise RuntimeError("Incomplete search results, keeping the previous profile")
-    if len(prs["items"]) != min(4, prs["total_count"]) or merged["total_count"] > prs["total_count"]:
+    if len(prs["items"]) != min(PR_LIMIT, prs["total_count"]) or merged["total_count"] > prs["total_count"]:
         raise RuntimeError("Inconsistent PR counts")
     return repos, prs["total_count"], merged["total_count"], prs["items"]
 
@@ -160,29 +169,49 @@ def chart(repos, prs, merged, mobile=False):
     return "\n".join(svg + ["</g>", "</g>", "</svg>\n"])
 
 
+def project_image(owner, logo):
+    # GitHub renders these badges as standalone SVGs, so embed the image.
+    if logo:
+        image = (ROOT / ".github" / "logos" / logo).read_bytes()
+        mime = "image/png"
+    else:
+        # Use the repository owner's public avatar for new projects.
+        try:
+            with urlopen(f"https://avatars.githubusercontent.com/{owner}?s=64", timeout=5) as response:
+                mime = response.headers.get_content_type()
+                image = response.read(65537)
+        except OSError:
+            return None
+        if mime not in {"image/png", "image/jpeg", "image/webp"} or not 0 < len(image) <= 65536:
+            return None
+    return f"data:{mime};base64," + base64.b64encode(image).decode("ascii")
+
+
 def pr_badge(pr, slot):
     match = re.fullmatch(r"https://github\.com/([a-zA-Z0-9._-]+)/([a-zA-Z0-9._-]+)/pull/(\d+)",
                          pr["html_url"])
     if not match:
         raise ValueError("Unexpected public PR link")
     owner, project, number = match.groups()
-    aliases = {"passbolt/passbolt_browser_extension": "Passbolt",
-               "BCUninstaller/Bulk-Crap-Uninstaller": "BCU"}
-    name = aliases.get(f"{owner}/{project}", project)
-    limit = max(4, 14 - len(number))
-    label = name if len(name) <= limit else name[:limit - 1] + "…"
+    name, logo = PROJECTS.get(f"{owner}/{project}".lower(), (project, None))
+    label = name if len(name) <= 13 else name[:12] + "…"
     state = "merged" if pr["pull_request"].get("merged_at") else pr["state"]
     if state == "open" and pr.get("draft"):
         state = "draft"
     color = {"open": "#79ebd3", "merged": "#c7a6ff", "closed": "#ff92a7", "draft": "#bcb7d4"}[state]
-    icon = MERGED_ICON if state == "merged" else PR_ICON
+    image = project_image(owner, logo)
+    if image:
+        icon = f'<image x="11" y="12" width="26" height="26" xlink:href="{image}"/>'
+    else:
+        icon = f'<path transform="translate(12 13)" d="{PR_ICON}" fill="none" stroke="#211c44" stroke-width="2"/>'
     title = f"{owner}/{project} #{number} ({state})"
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="146" height="38" viewBox="0 0 146 38" role="img">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="148" height="50" viewBox="0 0 148 50" role="img">
 <title>{title}</title>
-<rect x=".5" y=".5" width="145" height="37" fill="#211c44" stroke="#49406a" rx="8"/>
-<path transform="translate(7 10) scale(.75)" d="{icon}" fill="none" stroke="{color}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-{text(31, 24, label, 12, "#fff0d3", 600)}
-{text(138, 24, "#" + number, 13, color, 600, "end")}
+<rect x=".5" y=".5" width="147" height="49" fill="#1b193a" stroke="{color}" stroke-opacity=".6" rx="10"/>
+<rect x="7" y="8" width="34" height="34" rx="8" fill="#f7f6ff"/>
+{icon}
+{text(48, 21, label, 13, "#fff0d3", 650, font=SANS)}
+{text(48, 38, f"#{number} · {state}", 12 if len(number) <= 5 else 11, color, 600, font=SANS)}
 </svg>
 '''
     file = f"pr-{slot}.svg"
@@ -214,7 +243,7 @@ def update(root, data):
         path = root / name
         if not path.exists() or path.read_text(encoding="utf-8") != content:
             path.write_bytes(content.encode("utf-8"))
-    for slot in range(len(links) + 1, 5):
+    for slot in range(len(links) + 1, PR_LIMIT + 1):
         (root / "assets" / f"pr-{slot}.svg").unlink(missing_ok=True)
 
 
