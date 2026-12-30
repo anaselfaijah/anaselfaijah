@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="246" viewBox="0 0 1000 246" role="img">
 <title>Languages and GitHub stats for anaselfaijah</title>
-<desc>Code by bytes in original public repositories. Python 93.43%, Shell 4.25%, PowerShell 2.32%. 12 repositories, 11 stars, 6 public pull requests, 2 merged.</desc>
+<desc>Code by bytes in original public repositories. Python 93.43%, Shell 4.25%, PowerShell 2.32%. 12 repositories, 11 stars, 7 public pull requests, 2 merged.</desc>
 <defs><linearGradient id="sky" x2="95%" y2="100%"><stop stop-color="#211c44"/><stop offset="1" stop-color="#13132e"/></linearGradient></defs>
 <g transform="translate(0 0)">
   <rect x="1" y="1" width="488" height="244" rx="18" fill="url(#sky)" stroke="#3b345c" stroke-width="2"/>
@@ -39,7 +39,7 @@
 <text x="316" y="115" fill="#fff0d3" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="31" font-weight="700" text-anchor="start">11</text>
 <text x="316" y="137" fill="#cbc4e5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" text-anchor="start">stars</text>
 <path transform="translate(33 171) scale(1.42)" stroke="#ff8db4" d="M5 9v6M12 6h4q3 0 3 3v6M15 3l-3 3 3 3M5 3a3 3 0 1 0 .01 0M5 15a3 3 0 1 0 .01 0M19 15a3 3 0 1 0 .01 0" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
-<text x="85" y="190" fill="#fff0d3" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="31" font-weight="700" text-anchor="start">6</text>
+<text x="85" y="190" fill="#fff0d3" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="31" font-weight="700" text-anchor="start">7</text>
 <text x="85" y="212" fill="#cbc4e5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" text-anchor="start">pull requests</text>
 <path transform="translate(264 171) scale(1.42)" stroke="#b89bff" d="M6 8v8M6 8q1 10 10 10M6 2a3 3 0 1 0 .01 0M6 16a3 3 0 1 0 .01 0M19 15a3 3 0 1 0 .01 0" stroke-width="1.85" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
 <text x="316" y="190" fill="#fff0d3" font-family="Consolas, 'Liberation Mono', 'Courier New', monospace" font-size="31" font-weight="700" text-anchor="start">2</text>
